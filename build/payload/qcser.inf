@@ -1,0 +1,278 @@
+; Windows Virtual Serial Port Setup File
+; Manufacturer: Quectel Incorporated
+; Copyright (c) 2015 Quectel Technologies, Inc.
+; All rights reserved.
+; 
+
+[Version]
+signature  = "$WINDOWS NT$"
+Class      = Ports
+Provider   = %QUECTEL%
+ClassGuid  = {4D36E978-E325-11CE-BFC1-08002BE10318}
+DriverVer = 01/15/2023,9.55.56.470
+Catalogfile= qcser.cat
+
+[ControlFlags]
+ExcludeFromSelect = *
+
+[Manufacturer]
+%QUECTEL% = QcomSerialPort, NTx86, NTamd64
+
+[SourceDisksNames.x86]
+1000 = %QcomSrcDisk%,"",,\serial\i386
+
+[SourceDisksNames.amd64]
+1001 = %QcomSrcDisk%,"",,\serial\amd64
+
+[SourceDisksFiles.x86]
+  qcusbser.sys = 1000
+  
+[SourceDisksFiles.amd64]
+  qcusbser.sys = 1001
+
+[QcomSerialPort.NTx86]
+;AG35
+%Quectel04350% = QportInstall00, USB\VID_2C7C&PID_0435&MI_02
+%Quectel04351% = QportInstall00, USB\VID_2C7C&PID_0435&MI_03
+%Quectel04352% = QportInstall00, USB\VID_2C7C&PID_0435&MI_04
+;EC21 EC25 EC20 R2.0
+%Quectel01251% = QportInstall00, USB\VID_2C7C&PID_0125&MI_02
+%Quectel01252% = QportInstall00, USB\VID_2C7C&PID_0125&MI_03
+%Quectel01253% = QportInstall00, USB\VID_2C7C&PID_0125&MI_04
+%Quectel01211% = QportInstall00, USB\VID_2C7C&PID_0121&MI_02
+%Quectel01212% = QportInstall00, USB\VID_2C7C&PID_0121&MI_03
+%Quectel01213% = QportInstall00, USB\VID_2C7C&PID_0121&MI_04
+
+;Qualcomm 9008
+%Quectel90080% = QportInstall00, USB\VID_05C6&PID_9008
+
+;AG520
+%Quectel04520% = QportInstall00, USB\VID_2C7C&PID_0452&MI_02
+%Quectel04521% = QportInstall00, USB\VID_2C7C&PID_0452&MI_03
+%Quectel04522% = QportInstall00, USB\VID_2C7C&PID_0452&MI_04
+
+;EG06EA RNDIS,DM,NMEA,AT,MODEM
+%Quectel03062% = QportInstall00, USB\VID_2C7C&PID_0306&MI_02
+%Quectel03063% = QportInstall00, USB\VID_2C7C&PID_0306&MI_03
+%Quectel03064% = QportInstall00, USB\VID_2C7C&PID_0306&MI_04
+
+;X12 RNDIS,DM,NMEA,AT,MODEM
+%Quectel_DM% = QportInstall00, USB\VID_2C7C&PID_0514&MI_02
+%Quectel0_NMEA% = QportInstall00, USB\VID_2C7C&PID_0514&MI_03
+%Quectel0_AT% = QportInstall00, USB\VID_2C7C&PID_0514&MI_04
+%Quectel_DM% = QportInstall00, USB\VID_2C7C&PID_030B&MI_02
+%Quectel0_NMEA% = QportInstall00, USB\VID_2C7C&PID_030B&MI_03
+%Quectel0_AT% = QportInstall00, USB\VID_2C7C&PID_030B&MI_04
+
+;x6x RNDIS,DM,NMEA,AT,MODEM
+%Quectel_DM% = QportInstall00, USB\VID_2C7C&PID_0801&MI_02
+%Quectel0_NMEA% = QportInstall00, USB\VID_2C7C&PID_0801&MI_03
+%Quectel0_AT% = QportInstall00, USB\VID_2C7C&PID_0801&MI_04
+
+;x55 RM500Q
+%Quectel_DM% = QportInstall00, USB\VID_2C7C&PID_0800&MI_02
+%Quectel0_NMEA% = QportInstall00, USB\VID_2C7C&PID_0800&MI_03
+%Quectel0_AT% = QportInstall00, USB\VID_2C7C&PID_0800&MI_04
+
+;x55 RM500U
+%Quectel_DM% = QportInstall00, USB\VID_2C7C&PID_0900&MI_02
+%Quectel0_NMEA% = QportInstall00, USB\VID_2C7C&PID_0900&MI_03
+%Quectel0_AT% = QportInstall00, USB\VID_2C7C&PID_0900&MI_04
+
+;QCX216 EG800Q
+;%Quectel_DM% = QportInstall00, USB\VID_2C7C&PID_6007&MI_02
+;%Quectel0_NMEA% = QportInstall00, USB\VID_2C7C&PID_6007&MI_03
+;%Quectel0_AT% = QportInstall00, USB\VID_2C7C&PID_6007&MI_04
+
+;EM05G 鏍囧噯椤圭洰
+%Quectel_DM% = QportInstall00, USB\VID_2C7C&PID_030E&MI_02
+%Quectel0_NMEA% = QportInstall00, USB\VID_2C7C&PID_030E&MI_03
+%Quectel0_AT% = QportInstall00, USB\VID_2C7C&PID_030E&MI_04
+
+; EG91
+%Quectel_DM% = QportInstall00, USB\VID_2C7C&PID_0191&MI_02
+%Quectel_NMEA% = QportInstall00, USB\VID_2C7C&PID_0191&MI_03
+%Quectel_AT% = QportInstall00, USB\VID_2C7C&PID_0191&MI_04
+
+; EG95
+%Quectel_DM% = QportInstall00, USB\VID_2C7C&PID_0195&MI_02
+%Quectel_NMEA% = QportInstall00, USB\VID_2C7C&PID_0195&MI_03
+%Quectel_AT% = QportInstall00, USB\VID_2C7C&PID_0195&MI_04
+
+[QcomSerialPort.NTamd64]
+; === DJI Baiwang 2CA3:4006 (added) ===
+%Quectel_DM%    = QportInstall00, USB\VID_2CA3&PID_4006&MI_00
+%Quectel0_NMEA% = QportInstall00, USB\VID_2CA3&PID_4006&MI_01
+%Quectel0_AT%   = QportInstall00, USB\VID_2CA3&PID_4006&MI_02
+%Quectel_DM%    = QportInstall00, USB\VID_2CA3&PID_4006&MI_03
+;AG35
+%Quectel04350% = QportInstall00, USB\VID_2C7C&PID_0435&MI_02
+%Quectel04351% = QportInstall00, USB\VID_2C7C&PID_0435&MI_03
+%Quectel04352% = QportInstall00, USB\VID_2C7C&PID_0435&MI_04
+;EC21 EC25 EC20 R2.0
+%Quectel01251% = QportInstall00, USB\VID_2C7C&PID_0125&MI_02
+%Quectel01252% = QportInstall00, USB\VID_2C7C&PID_0125&MI_03
+%Quectel01253% = QportInstall00, USB\VID_2C7C&PID_0125&MI_04
+%Quectel01211% = QportInstall00, USB\VID_2C7C&PID_0121&MI_02
+%Quectel01212% = QportInstall00, USB\VID_2C7C&PID_0121&MI_03
+%Quectel01213% = QportInstall00, USB\VID_2C7C&PID_0121&MI_04
+
+;Qualcomm 9008
+%Quectel90080% = QportInstall00, USB\VID_05C6&PID_9008
+
+;AG520
+%Quectel04520% = QportInstall00, USB\VID_2C7C&PID_0452&MI_02
+%Quectel04521% = QportInstall00, USB\VID_2C7C&PID_0452&MI_03
+%Quectel04522% = QportInstall00, USB\VID_2C7C&PID_0452&MI_04
+
+;EG06EA RNDIS,DM,NMEA,AT,MODEM
+%Quectel03062% = QportInstall00, USB\VID_2C7C&PID_0306&MI_02
+%Quectel03063% = QportInstall00, USB\VID_2C7C&PID_0306&MI_03
+%Quectel03064% = QportInstall00, USB\VID_2C7C&PID_0306&MI_04
+
+;X12 RNDIS,DM,NMEA,AT,MODEM
+%Quectel_DM% = QportInstall00, USB\VID_2C7C&PID_0514&MI_02
+%Quectel0_NMEA% = QportInstall00, USB\VID_2C7C&PID_0514&MI_03
+%Quectel0_AT% = QportInstall00, USB\VID_2C7C&PID_0514&MI_04
+%Quectel_DM% = QportInstall00, USB\VID_2C7C&PID_030B&MI_02
+%Quectel0_NMEA% = QportInstall00, USB\VID_2C7C&PID_030B&MI_03
+%Quectel0_AT% = QportInstall00, USB\VID_2C7C&PID_030B&MI_04
+
+;x6x RNDIS,DM,NMEA,AT,MODEM
+%Quectel_DM% = QportInstall00, USB\VID_2C7C&PID_0801&MI_02
+%Quectel0_NMEA% = QportInstall00, USB\VID_2C7C&PID_0801&MI_03
+%Quectel0_AT% = QportInstall00, USB\VID_2C7C&PID_0801&MI_04
+
+;x55 RM500Q
+%Quectel_DM% = QportInstall00, USB\VID_2C7C&PID_0800&MI_02
+%Quectel0_NMEA% = QportInstall00, USB\VID_2C7C&PID_0800&MI_03
+%Quectel0_AT% = QportInstall00, USB\VID_2C7C&PID_0800&MI_04
+
+;x55 RM500U
+%Quectel_DM% = QportInstall00, USB\VID_2C7C&PID_0900&MI_02
+%Quectel0_NMEA% = QportInstall00, USB\VID_2C7C&PID_0900&MI_03
+%Quectel0_AT% = QportInstall00, USB\VID_2C7C&PID_0900&MI_04
+
+;QCX216 EG800Q
+;%Quectel_DM% = QportInstall00, USB\VID_2C7C&PID_6007&MI_02
+;%Quectel0_NMEA% = QportInstall00, USB\VID_2C7C&PID_6007&MI_03
+;%Quectel0_AT% = QportInstall00, USB\VID_2C7C&PID_6007&MI_04
+
+;EM05G 鏍囧噯椤圭洰
+%Quectel_DM% = QportInstall00, USB\VID_2C7C&PID_030E&MI_02
+%Quectel0_NMEA% = QportInstall00, USB\VID_2C7C&PID_030E&MI_03
+%Quectel0_AT% = QportInstall00, USB\VID_2C7C&PID_030E&MI_04
+
+; EG91
+%Quectel_DM% = QportInstall00, USB\VID_2C7C&PID_0191&MI_02
+%Quectel_NMEA% = QportInstall00, USB\VID_2C7C&PID_0191&MI_03
+%Quectel_AT% = QportInstall00, USB\VID_2C7C&PID_0191&MI_04
+
+
+; EG95
+%Quectel_DM% = QportInstall00, USB\VID_2C7C&PID_0195&MI_02
+%Quectel_NMEA% = QportInstall00, USB\VID_2C7C&PID_0195&MI_03
+%Quectel_AT% = QportInstall00, USB\VID_2C7C&PID_0195&MI_04
+
+[QportInstall00.NT]
+CopyFiles=QCUsbDriverFiles
+AddReg = All00, AddReg
+
+[QCUsbDriverFiles]
+qcusbser.sys
+
+[DestinationDirs]
+DefaultDestDir = 12
+
+[QportInstall00.NT.Services]
+AddService=qcusbser,  0x00000002, QC_USBSerialService
+
+[QC_USBSerialService]
+DisplayName   = %QCUSBSER%
+ServiceType   = 1
+StartType     = 3
+ErrorControl  = 1
+ServiceBinary = %12%\qcusbser.sys
+
+[All00]
+HKR,,NTMPDriver,,qcusbser.sys
+
+[DevFunction1]
+HKR,,QCDeviceFunction,0x00010001,1
+
+[DevFunction2]
+HKR,,QCDeviceFunction,0x00010001,2
+
+[RegEntries]
+HKR, , QCDriverSelectiveSuspendIdleTime, 0x00010001, 0x80000003
+HKR, , QCDriverPowerManagementEnabled, 0x00010001, 1
+
+
+[AddReg]
+HKR,,PortSubClass,1,01
+HKR,,EnumPropPages32,,"MsPorts.dll,SerialPortPropPageProvider"
+HKLM,SYSTEM\CurrentControlSet\Control\UsbFlags,IgnoreHWSerNum05C69025,1,1
+HKLM,SYSTEM\CurrentControlSet\Control\UsbFlags,IgnoreHWSerNum05C69026,1,1
+HKLM,SYSTEM\CurrentControlSet\Control\UsbFlags,IgnoreHWSerNum05C69031,1,1
+HKLM,SYSTEM\CurrentControlSet\Control\UsbFlags,IgnoreHWSerNum05C69032,1,1
+HKLM,SYSTEM\CurrentControlSet\Control\UsbFlags,IgnoreHWSerNum05C69037,1,1
+HKLM,SYSTEM\CurrentControlSet\Control\UsbFlags,IgnoreHWSerNum05C69038,1,1
+HKLM,SYSTEM\CurrentControlSet\Control\UsbFlags,IgnoreHWSerNum2C7C0125,1,1
+HKLM,SYSTEM\CurrentControlSet\Control\UsbFlags,IgnoreHWSerNum2C7C0121,1,1
+HKLM,SYSTEM\CurrentControlSet\Control\UsbFlags,IgnoreHWSerNum2C7C0435,1,1
+HKLM,SYSTEM\CurrentControlSet\Control\UsbFlags,IgnoreHWSerNum2C7C0306,1,1
+HKLM,SYSTEM\CurrentControlSet\Control\UsbFlags,IgnoreHWSerNum2C7C0296,1,1
+HKLM,SYSTEM\CurrentControlSet\Control\UsbFlags,IgnoreHWSerNum2C7C0191,1,1
+HKLM,SYSTEM\CurrentControlSet\Control\UsbFlags,IgnoreHWSerNum2C7C0195,1,1
+HKLM,SYSTEM\CurrentControlSet\Control\UsbFlags,IgnoreHWSerNum2C7C0514,1,1
+HKLM,SYSTEM\CurrentControlSet\Control\UsbFlags,IgnoreHWSerNum2C7C0801,1,1
+HKLM,SYSTEM\CurrentControlSet\Control\UsbFlags,IgnoreHWSerNum2C7C6007,1,1
+HKLM,SYSTEM\CurrentControlSet\Control\UsbFlags,IgnoreHWSerNum2C7C030E,1,1
+HKLM,SYSTEM\CurrentControlSet\Control\UsbFlags,IgnoreHWSerNum2C7C0191,1,1
+HKLM,SYSTEM\CurrentControlSet\Control\UsbFlags,IgnoreHWSerNum2C7C0195,1,1
+
+[Strings]
+QCUSBSER = "Quectel USB Device for Legacy Serial Communication(Q)"
+QcomSrcDisk = "QUECTEL USB Driver Disk"
+QUECTEL   = "Quectel Incorporated"
+
+;AG35
+Quectel04350 = "Quectel USB DM Port"
+Quectel04351 = "Quectel USB NMEA Port"
+Quectel04352 = "Quectel USB AT Port"
+;BG96
+Quectel02961 = "Quectel USB DM Port"
+Quectel02962 = "Quectel USB NMEA Port"
+Quectel02963 = "Quectel USB AT Port"
+;EC21 EC25 EC20 R2.0
+Quectel01251 = "Quectel USB DM Port"
+Quectel01252 = "Quectel USB NMEA Port"
+Quectel01253 = "Quectel USB AT Port"
+Quectel01211 = "Quectel USB DM Port"
+Quectel01212 = "Quectel USB NMEA Port"
+Quectel01213 = "Quectel USB AT Port"
+Quectel90080 = "Quectel QDLoader 9008"
+;EP06 EM06 EG06    
+Quectel03062 = "Quectel USB DM Port"
+Quectel03063 = "Quectel USB NMEA Port"
+Quectel03064 = "Quectel USB AT Port"
+;EG91 EG95
+Quectel01911 = "Quectel USB DM Port"
+Quectel01912 = "Quectel USB NMEA Port"
+Quectel01913 = "Quectel USB AT Port"
+Quectel01951 = "Quectel USB DM Port"
+Quectel01952 = "Quectel USB NMEA Port"
+Quectel01953 = "Quectel USB AT Port"
+
+;AG520
+Quectel04520 = "Quectel USB DM Port"
+Quectel04521 = "Quectel USB NMEA Port"
+Quectel04522 = "Quectel USB AT Port"
+
+Quectel_DM = "Quectel USB DM Port"
+Quectel0_NMEA = "Quectel USB NMEA Port"
+Quectel0_AT ="Quectel USB AT Port"
+
+Quectel_NMEA = "Quectel USB NMEA Port"
+Quectel_AT ="Quectel USB AT Port"
+

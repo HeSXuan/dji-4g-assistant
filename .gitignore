@@ -1,0 +1,33 @@
+# 构建与调试产物
+*.log
+build/*.log
+build/close.log
+build/dpi.log
+debug.log
+export-test/
+
+# 含隐私信息的旧截图（IMEI / ICCID / IMSI / 手机号）
+build/shots/4-off.png
+build/shots/5-on.png
+build/shots/6-sms-rt.png
+build/shots/tab-test.png
+build/shots/crop.png
+build/shots/crop2.png
+build/shots/extracted-icon.png
+build/shots/icon16.png
+build/shots/icon48.png
+
+# 临时测试脚本
+build/patch-*.ps1
+build/*-test*.ps1
+build/urc-test.ps1
+build/toggle-test*.ps1
+build/perf-test.ps1
+build/close-test.ps1
+build/show-test.ps1
+build/capture-hidpi.ps1
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
