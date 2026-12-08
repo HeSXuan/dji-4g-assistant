@@ -19,22 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-## 授权范围说明 / Scope
-
-上述 MIT 许可仅适用于本项目的原创代码与文档（`build/App.cs`、`build/Net.cs`、
-`build/*.ps1`、`README.md` 等）。
-
-以下第三方组件**不在** MIT 许可范围内，版权归原厂商所有，详见 `NOTICE.md`：
-
-- `build/payload/qcser.inf`（修改自 Quectel 官方驱动安装文件）
-- `build/payload/qcusbser.sys`
-- `build/payload/qcusbser_x86.sys`
-- `DJI 4G 助手.exe` 中内嵌的上述驱动文件
-
-The MIT license above applies only to the original source code and documents of
-this project. The Quectel driver files listed above are third-party components,
-are NOT covered by this license, and remain the property of their respective
-owners. See `NOTICE.md` for details.

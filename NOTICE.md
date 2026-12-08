@@ -1,4 +1,4 @@
-# NOTICE
+﻿# NOTICE
 
 本仓库包含以下第三方组件，其版权归原厂商所有：
 
@@ -13,3 +13,14 @@
 
 本项目与 DJI（大疆）、Quectel（移远）无任何关联，为第三方非官方工具。
 使用本工具造成的任何后果由使用者自行承担。
+
+## 授权范围
+
+`LICENSE` 中的 MIT 许可仅适用于本项目的原创代码与文档
+（`build/App.cs`、`build/Net.cs`、`build/*.ps1`、`README.md` 等）。
+
+上述第三方驱动组件**不在** MIT 许可范围内，版权归原厂商所有。
+
+The MIT license in `LICENSE` applies only to the original source code and
+documents of this project. The Quectel driver components listed above are NOT
+covered by that license and remain the property of their respective owners.
