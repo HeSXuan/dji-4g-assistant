@@ -1943,7 +1943,7 @@ namespace Dji4G
             lblIp.Text = online ? "已连接   " + mi.Ip : mi.State;
             lblIp.ForeColor = online ? Pal.Ok : Pal.Fg;
             lblNet.Text = "接口 " + mi.Name + "      信号 " + mi.SignalPct +
-                          "      网络注册 " + (online ? "已连接" : (mi.State.Length > 0 ? mi.State : "—"));
+                          "      网络注册 " + (online ? "已连接" : (simOk ? "已注册" : "未注册"));
 
             lblImei.Text = mi.DeviceId;
             lblSpn.Text = mi.IccId;

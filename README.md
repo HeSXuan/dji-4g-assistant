@@ -6,6 +6,20 @@
 
 ---
 
+## 界面预览
+
+> 截图为 150% 缩放下的原生渲染；IMEI / ICCID / IMSI 等敏感信息已打码。
+
+| 状态总览 | 短信中心 |
+| --- | --- |
+| <img src="build/shots/1-status.png" width="640"> | <img src="build/shots/2-sms.png" width="640"> |
+
+| 驱动管理 | 关闭确认 |
+| --- | --- |
+| <img src="build/shots/3-driver.png" width="640"> | <img src="build/shots/7-close-confirm.png" width="360"> |
+
+---
+
 ## 一、短信实时到达
 
 不再需要点「刷新」：
